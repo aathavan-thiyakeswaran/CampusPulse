@@ -132,39 +132,95 @@ st.caption(
 
 
 # ==========================================
-# 5. MYSQL CONNECTION
+# 5. DATA SOURCE CONFIGURATION
+# ==========================================
+
+# Local development can use MySQL.
+# Cloud deployment can use the CSV files committed to GitHub.
+# Set CAMPUSPULSE_DATA_SOURCE=mysql or csv to override the automatic choice.
+
+def get_setting(name, default=None):
+    value = os.getenv(name)
+
+    if value:
+        return value
+
+    try:
+        return st.secrets.get(name, default)
+    except Exception:
+        return default
+
+
+DB_PASSWORD = get_setting("CAMPUSPULSE_DB_PASSWORD")
+DATA_SOURCE = get_setting(
+    "CAMPUSPULSE_DATA_SOURCE",
+    "mysql" if DB_PASSWORD else "csv"
+).lower()
+
+CSV_DATA_DIR = BASE_DIR / "data" / "cleaned"
+
+ELECTRICITY_CSV = CSV_DATA_DIR / "electricity_usage.csv"
+WATER_CSV = CSV_DATA_DIR / "water_usage.csv"
+FOOD_CSV = CSV_DATA_DIR / "food_waste.csv"
+
+
+# ==========================================
+# 6. LOAD DATA
 # ==========================================
 
 def get_connection():
 
-    password = os.getenv("CAMPUSPULSE_DB_PASSWORD")
+    password = get_setting("CAMPUSPULSE_DB_PASSWORD")
 
     if not password:
         raise ValueError(
-            "Database password not found. "
-            "Set CAMPUSPULSE_DB_PASSWORD in PowerShell."
+            "MySQL password is not configured. "
+            "Set CAMPUSPULSE_DB_PASSWORD or use CSV data mode."
         )
 
     return mysql.connector.connect(
-        host="localhost",
-        user="root",
+        host=get_setting("CAMPUSPULSE_DB_HOST", "localhost"),
+        user=get_setting("CAMPUSPULSE_DB_USER", "root"),
         password=password,
-        database="campuspulse",
-        port=3306
+        database=get_setting("CAMPUSPULSE_DB_NAME", "campuspulse"),
+        port=int(get_setting("CAMPUSPULSE_DB_PORT", 3306))
     )
 
 
-# ==========================================
-# 6. LOAD DATA FROM MYSQL
-# ==========================================
+@st.cache_data(ttl=60)
+def load_csv_data():
+
+    required_files = [
+        ELECTRICITY_CSV,
+        WATER_CSV,
+        FOOD_CSV
+    ]
+
+    missing_files = [
+        str(file_path.relative_to(BASE_DIR))
+        for file_path in required_files
+        if not file_path.exists()
+    ]
+
+    if missing_files:
+        raise FileNotFoundError(
+            "Required cleaned CSV files are missing: "
+            + ", ".join(missing_files)
+        )
+
+    electricity = pd.read_csv(ELECTRICITY_CSV)
+    water = pd.read_csv(WATER_CSV)
+    food = pd.read_csv(FOOD_CSV)
+
+    return electricity, water, food
+
 
 @st.cache_data(ttl=60)
-def load_data():
+def load_mysql_data():
 
     connection = get_connection()
 
     try:
-
         electricity = pd.read_sql(
             "SELECT * FROM electricity_usage",
             connection
@@ -183,17 +239,37 @@ def load_data():
     finally:
         connection.close()
 
-    electricity["date"] = pd.to_datetime(
-        electricity["date"]
+    return electricity, water, food
+
+
+@st.cache_data(ttl=60)
+def load_data():
+
+    if DATA_SOURCE == "mysql":
+        return load_mysql_data()
+
+    if DATA_SOURCE == "csv":
+        return load_csv_data()
+
+    raise ValueError(
+        "Invalid CAMPUSPULSE_DATA_SOURCE. Choose 'mysql' or 'csv'."
     )
 
-    water["date"] = pd.to_datetime(
-        water["date"]
-    )
 
-    food["date"] = pd.to_datetime(
-        food["date"]
-    )
+def prepare_dates(electricity, water, food):
+
+    for dataframe in (electricity, water, food):
+        if "date" not in dataframe.columns:
+            raise ValueError(
+                "A dataset is missing the required 'date' column."
+            )
+
+        dataframe["date"] = pd.to_datetime(
+            dataframe["date"],
+            errors="coerce"
+        )
+
+        dataframe.dropna(subset=["date"], inplace=True)
 
     return electricity, water, food
 
@@ -205,10 +281,19 @@ def load_data():
 try:
 
     electricity, water, food = load_data()
+    electricity, water, food = prepare_dates(
+        electricity, water, food
+    )
 
     if electricity.empty or water.empty or food.empty:
-        st.warning("Some database tables contain no records.")
+        st.warning(
+            "One or more datasets contain no valid records. "
+            "Check the selected data source and CSV/database contents."
+        )
         st.stop()
+
+    source_label = "MySQL database" if DATA_SOURCE == "mysql" else "CSV files"
+    st.sidebar.success(f"Data source: {source_label}")
 
 
     # ======================================
@@ -269,6 +354,13 @@ try:
             start_date, end_date
         )
     ]
+
+    if electricity.empty or water.empty or food.empty:
+        st.warning(
+            "No records were found for the selected date range. "
+            "Choose a wider date range."
+        )
+        st.stop()
 
 
     # ======================================
@@ -786,6 +878,7 @@ except Exception as error:
     )
 
     st.info(
-        "Check MySQL Server, database password, "
-        "database tables and report files."
+        "For local MySQL mode, check the MySQL Server, database "
+        "credentials and tables. For cloud CSV mode, confirm that "
+        "the three cleaned CSV files exist in data/cleaned/."
     )
