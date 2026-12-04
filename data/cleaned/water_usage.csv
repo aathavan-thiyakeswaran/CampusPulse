@@ -1,0 +1,451 @@
+location_id,location_name,category,date,water_litres
+C101,Classroom 1,Classroom,2026-11-05,176.27
+C101,Classroom 1,Classroom,2026-11-06,221.12
+C101,Classroom 1,Classroom,2026-11-07,69.47
+C101,Classroom 1,Classroom,2026-11-08,80.29
+C101,Classroom 1,Classroom,2026-11-09,194.65
+C101,Classroom 1,Classroom,2026-11-10,167.43
+C101,Classroom 1,Classroom,2026-11-11,128.34
+C101,Classroom 1,Classroom,2026-11-12,164.82
+C101,Classroom 1,Classroom,2026-11-13,188.48
+C101,Classroom 1,Classroom,2026-11-14,56.75
+C101,Classroom 1,Classroom,2026-11-15,69.56
+C101,Classroom 1,Classroom,2026-11-16,141.53
+C101,Classroom 1,Classroom,2026-11-17,182.99
+C101,Classroom 1,Classroom,2026-11-18,190.14
+C101,Classroom 1,Classroom,2026-11-19,172.12
+C101,Classroom 1,Classroom,2026-11-20,230.01
+C101,Classroom 1,Classroom,2026-11-21,60.58
+C101,Classroom 1,Classroom,2026-11-22,58.81
+C101,Classroom 1,Classroom,2026-11-23,127.09
+C101,Classroom 1,Classroom,2026-11-24,185.32
+C101,Classroom 1,Classroom,2026-11-25,184.63
+C101,Classroom 1,Classroom,2026-11-26,171.87
+C101,Classroom 1,Classroom,2026-11-27,160.56
+C101,Classroom 1,Classroom,2026-11-28,83.42
+C101,Classroom 1,Classroom,2026-11-29,52.96
+C101,Classroom 1,Classroom,2026-11-30,169.6
+C101,Classroom 1,Classroom,2026-12-01,196.52
+C101,Classroom 1,Classroom,2026-12-02,205.14
+C101,Classroom 1,Classroom,2026-12-03,171.65
+C101,Classroom 1,Classroom,2026-12-04,206.34
+C102,Classroom 2,Classroom,2026-11-05,174.99
+C102,Classroom 2,Classroom,2026-11-06,147.7
+C102,Classroom 2,Classroom,2026-11-07,86.65
+C102,Classroom 2,Classroom,2026-11-08,82.84
+C102,Classroom 2,Classroom,2026-11-09,162.58
+C102,Classroom 2,Classroom,2026-11-10,221.53
+C102,Classroom 2,Classroom,2026-11-11,222.25
+C102,Classroom 2,Classroom,2026-11-12,202.19
+C102,Classroom 2,Classroom,2026-11-13,171.93
+C102,Classroom 2,Classroom,2026-11-14,50.53
+C102,Classroom 2,Classroom,2026-11-15,75.86
+C102,Classroom 2,Classroom,2026-11-16,166.01
+C102,Classroom 2,Classroom,2026-11-17,166.45
+C102,Classroom 2,Classroom,2026-11-18,188.88
+C102,Classroom 2,Classroom,2026-11-19,193.86
+C102,Classroom 2,Classroom,2026-11-20,206.15
+C102,Classroom 2,Classroom,2026-11-21,68.46
+C102,Classroom 2,Classroom,2026-11-22,56.19
+C102,Classroom 2,Classroom,2026-11-23,187.05
+C102,Classroom 2,Classroom,2026-11-24,173.67
+C102,Classroom 2,Classroom,2026-11-25,168.64
+C102,Classroom 2,Classroom,2026-11-26,158.34
+C102,Classroom 2,Classroom,2026-11-27,190.91
+C102,Classroom 2,Classroom,2026-11-28,73.89
+C102,Classroom 2,Classroom,2026-11-29,71.2
+C102,Classroom 2,Classroom,2026-11-30,179.28
+C102,Classroom 2,Classroom,2026-12-01,246.51
+C102,Classroom 2,Classroom,2026-12-02,188.14
+C102,Classroom 2,Classroom,2026-12-03,148.45
+C102,Classroom 2,Classroom,2026-12-04,200.3
+C103,Classroom 3,Classroom,2026-11-05,155.45
+C103,Classroom 3,Classroom,2026-11-06,142.15
+C103,Classroom 3,Classroom,2026-11-07,95.66
+C103,Classroom 3,Classroom,2026-11-08,65.88
+C103,Classroom 3,Classroom,2026-11-09,166.41
+C103,Classroom 3,Classroom,2026-11-10,181.85
+C103,Classroom 3,Classroom,2026-11-11,192.79
+C103,Classroom 3,Classroom,2026-11-12,221.85
+C103,Classroom 3,Classroom,2026-11-13,171.3
+C103,Classroom 3,Classroom,2026-11-14,58.71
+C103,Classroom 3,Classroom,2026-11-15,86.12
+C103,Classroom 3,Classroom,2026-11-16,184.99
+C103,Classroom 3,Classroom,2026-11-17,201.11
+C103,Classroom 3,Classroom,2026-11-18,144.35
+C103,Classroom 3,Classroom,2026-11-19,188.02
+C103,Classroom 3,Classroom,2026-11-20,189.35
+C103,Classroom 3,Classroom,2026-11-21,74.51
+C103,Classroom 3,Classroom,2026-11-22,64.29
+C103,Classroom 3,Classroom,2026-11-23,192.79
+C103,Classroom 3,Classroom,2026-11-24,197.73
+C103,Classroom 3,Classroom,2026-11-25,201.25
+C103,Classroom 3,Classroom,2026-11-26,157.84
+C103,Classroom 3,Classroom,2026-11-27,191.15
+C103,Classroom 3,Classroom,2026-11-28,92.49
+C103,Classroom 3,Classroom,2026-11-29,63.86
+C103,Classroom 3,Classroom,2026-11-30,157.97
+C103,Classroom 3,Classroom,2026-12-01,189.21
+C103,Classroom 3,Classroom,2026-12-02,202.33
+C103,Classroom 3,Classroom,2026-12-03,219.25
+C103,Classroom 3,Classroom,2026-12-04,253.44
+C104,Classroom 4,Classroom,2026-11-05,156.86
+C104,Classroom 4,Classroom,2026-11-06,193.03
+C104,Classroom 4,Classroom,2026-11-07,79.71
+C104,Classroom 4,Classroom,2026-11-08,71.21
+C104,Classroom 4,Classroom,2026-11-09,139.1
+C104,Classroom 4,Classroom,2026-11-10,203.12
+C104,Classroom 4,Classroom,2026-11-11,146.37
+C104,Classroom 4,Classroom,2026-11-12,190.4
+C104,Classroom 4,Classroom,2026-11-13,184.15
+C104,Classroom 4,Classroom,2026-11-14,59.66
+C104,Classroom 4,Classroom,2026-11-15,78.06
+C104,Classroom 4,Classroom,2026-11-16,208.45
+C104,Classroom 4,Classroom,2026-11-17,154.68
+C104,Classroom 4,Classroom,2026-11-18,193.87
+C104,Classroom 4,Classroom,2026-11-19,284.02
+C104,Classroom 4,Classroom,2026-11-20,210.66
+C104,Classroom 4,Classroom,2026-11-21,79.04
+C104,Classroom 4,Classroom,2026-11-22,80.2
+C104,Classroom 4,Classroom,2026-11-23,173.61
+C104,Classroom 4,Classroom,2026-11-24,182.21
+C104,Classroom 4,Classroom,2026-11-25,129.58
+C104,Classroom 4,Classroom,2026-11-26,136.46
+C104,Classroom 4,Classroom,2026-11-27,209.4
+C104,Classroom 4,Classroom,2026-11-28,60.36
+C104,Classroom 4,Classroom,2026-11-29,79.34
+C104,Classroom 4,Classroom,2026-11-30,185.84
+C104,Classroom 4,Classroom,2026-12-01,162.41
+C104,Classroom 4,Classroom,2026-12-02,197.12
+C104,Classroom 4,Classroom,2026-12-03,185.03
+C104,Classroom 4,Classroom,2026-12-04,203.02
+C105,Classroom 5,Classroom,2026-11-05,176.9
+C105,Classroom 5,Classroom,2026-11-06,203.38
+C105,Classroom 5,Classroom,2026-11-07,68.39
+C105,Classroom 5,Classroom,2026-11-08,64.94
+C105,Classroom 5,Classroom,2026-11-09,190.93
+C105,Classroom 5,Classroom,2026-11-10,204.78
+C105,Classroom 5,Classroom,2026-11-11,207.88
+C105,Classroom 5,Classroom,2026-11-12,166.93
+C105,Classroom 5,Classroom,2026-11-13,160.89
+C105,Classroom 5,Classroom,2026-11-14,80.37
+C105,Classroom 5,Classroom,2026-11-15,71.36
+C105,Classroom 5,Classroom,2026-11-16,152.34
+C105,Classroom 5,Classroom,2026-11-17,146.31
+C105,Classroom 5,Classroom,2026-11-18,141.39
+C105,Classroom 5,Classroom,2026-11-19,183.53
+C105,Classroom 5,Classroom,2026-11-20,141.23
+C105,Classroom 5,Classroom,2026-11-21,72.11
+C105,Classroom 5,Classroom,2026-11-22,76.99
+C105,Classroom 5,Classroom,2026-11-23,163.79
+C105,Classroom 5,Classroom,2026-11-24,169.6
+C105,Classroom 5,Classroom,2026-11-25,197.88
+C105,Classroom 5,Classroom,2026-11-26,146.58
+C105,Classroom 5,Classroom,2026-11-27,127.29
+C105,Classroom 5,Classroom,2026-11-28,78.35
+C105,Classroom 5,Classroom,2026-11-29,65.27
+C105,Classroom 5,Classroom,2026-11-30,166.69
+C105,Classroom 5,Classroom,2026-12-01,202.94
+C105,Classroom 5,Classroom,2026-12-02,161.29
+C105,Classroom 5,Classroom,2026-12-03,188.3
+C105,Classroom 5,Classroom,2026-12-04,197.0
+C106,Classroom 6,Classroom,2026-11-05,164.88
+C106,Classroom 6,Classroom,2026-11-06,196.48
+C106,Classroom 6,Classroom,2026-11-07,73.27
+C106,Classroom 6,Classroom,2026-11-08,65.61
+C106,Classroom 6,Classroom,2026-11-09,174.54
+C106,Classroom 6,Classroom,2026-11-10,209.67
+C106,Classroom 6,Classroom,2026-11-11,201.96
+C106,Classroom 6,Classroom,2026-11-12,180.57
+C106,Classroom 6,Classroom,2026-11-13,171.62
+C106,Classroom 6,Classroom,2026-11-14,70.59
+C106,Classroom 6,Classroom,2026-11-15,78.43
+C106,Classroom 6,Classroom,2026-11-16,236.49
+C106,Classroom 6,Classroom,2026-11-17,147.22
+C106,Classroom 6,Classroom,2026-11-18,201.37
+C106,Classroom 6,Classroom,2026-11-19,196.97
+C106,Classroom 6,Classroom,2026-11-20,155.77
+C106,Classroom 6,Classroom,2026-11-21,64.69
+C106,Classroom 6,Classroom,2026-11-22,70.41
+C106,Classroom 6,Classroom,2026-11-23,171.32
+C106,Classroom 6,Classroom,2026-11-24,164.78
+C106,Classroom 6,Classroom,2026-11-25,186.58
+C106,Classroom 6,Classroom,2026-11-26,166.31
+C106,Classroom 6,Classroom,2026-11-27,186.27
+C106,Classroom 6,Classroom,2026-11-28,56.8
+C106,Classroom 6,Classroom,2026-11-29,69.69
+C106,Classroom 6,Classroom,2026-11-30,219.83
+C106,Classroom 6,Classroom,2026-12-01,175.68
+C106,Classroom 6,Classroom,2026-12-02,152.93
+C106,Classroom 6,Classroom,2026-12-03,172.21
+C106,Classroom 6,Classroom,2026-12-04,157.66
+C107,Classroom 7,Classroom,2026-11-05,221.38
+C107,Classroom 7,Classroom,2026-11-06,190.85
+C107,Classroom 7,Classroom,2026-11-07,67.67
+C107,Classroom 7,Classroom,2026-11-08,72.14
+C107,Classroom 7,Classroom,2026-11-09,159.13
+C107,Classroom 7,Classroom,2026-11-10,193.45
+C107,Classroom 7,Classroom,2026-11-11,205.9
+C107,Classroom 7,Classroom,2026-11-12,159.28
+C107,Classroom 7,Classroom,2026-11-13,184.95
+C107,Classroom 7,Classroom,2026-11-14,63.27
+C107,Classroom 7,Classroom,2026-11-15,65.53
+C107,Classroom 7,Classroom,2026-11-16,165.8
+C107,Classroom 7,Classroom,2026-11-17,184.06
+C107,Classroom 7,Classroom,2026-11-18,230.66
+C107,Classroom 7,Classroom,2026-11-19,164.42
+C107,Classroom 7,Classroom,2026-11-20,193.28
+C107,Classroom 7,Classroom,2026-11-21,91.78
+C107,Classroom 7,Classroom,2026-11-22,66.93
+C107,Classroom 7,Classroom,2026-11-23,216.55
+C107,Classroom 7,Classroom,2026-11-24,213.42
+C107,Classroom 7,Classroom,2026-11-25,163.82
+C107,Classroom 7,Classroom,2026-11-26,181.27
+C107,Classroom 7,Classroom,2026-11-27,196.82
+C107,Classroom 7,Classroom,2026-11-28,70.46
+C107,Classroom 7,Classroom,2026-11-29,77.56
+C107,Classroom 7,Classroom,2026-11-30,149.63
+C107,Classroom 7,Classroom,2026-12-01,214.5
+C107,Classroom 7,Classroom,2026-12-02,159.79
+C107,Classroom 7,Classroom,2026-12-03,183.12
+C107,Classroom 7,Classroom,2026-12-04,181.82
+C108,Classroom 8,Classroom,2026-11-05,227.39
+C108,Classroom 8,Classroom,2026-11-06,206.23
+C108,Classroom 8,Classroom,2026-11-07,86.78
+C108,Classroom 8,Classroom,2026-11-08,79.41
+C108,Classroom 8,Classroom,2026-11-09,132.51
+C108,Classroom 8,Classroom,2026-11-10,124.94
+C108,Classroom 8,Classroom,2026-11-11,199.37
+C108,Classroom 8,Classroom,2026-11-12,182.0
+C108,Classroom 8,Classroom,2026-11-13,142.74
+C108,Classroom 8,Classroom,2026-11-14,71.4
+C108,Classroom 8,Classroom,2026-11-15,71.65
+C108,Classroom 8,Classroom,2026-11-16,177.59
+C108,Classroom 8,Classroom,2026-11-17,198.08
+C108,Classroom 8,Classroom,2026-11-18,154.62
+C108,Classroom 8,Classroom,2026-11-19,151.4
+C108,Classroom 8,Classroom,2026-11-20,205.79
+C108,Classroom 8,Classroom,2026-11-21,77.44
+C108,Classroom 8,Classroom,2026-11-22,63.44
+C108,Classroom 8,Classroom,2026-11-23,152.05
+C108,Classroom 8,Classroom,2026-11-24,147.66
+C108,Classroom 8,Classroom,2026-11-25,180.95
+C108,Classroom 8,Classroom,2026-11-26,185.78
+C108,Classroom 8,Classroom,2026-11-27,174.03
+C108,Classroom 8,Classroom,2026-11-28,80.18
+C108,Classroom 8,Classroom,2026-11-29,65.78
+C108,Classroom 8,Classroom,2026-11-30,117.85
+C108,Classroom 8,Classroom,2026-12-01,216.91
+C108,Classroom 8,Classroom,2026-12-02,173.28
+C108,Classroom 8,Classroom,2026-12-03,188.4
+C108,Classroom 8,Classroom,2026-12-04,210.23
+C109,Classroom 9,Classroom,2026-11-05,154.2
+C109,Classroom 9,Classroom,2026-11-06,185.49
+C109,Classroom 9,Classroom,2026-11-07,56.64
+C109,Classroom 9,Classroom,2026-11-08,60.32
+C109,Classroom 9,Classroom,2026-11-09,203.8
+C109,Classroom 9,Classroom,2026-11-10,219.96
+C109,Classroom 9,Classroom,2026-11-11,156.75
+C109,Classroom 9,Classroom,2026-11-12,194.55
+C109,Classroom 9,Classroom,2026-11-13,174.86
+C109,Classroom 9,Classroom,2026-11-14,57.07
+C109,Classroom 9,Classroom,2026-11-15,92.62
+C109,Classroom 9,Classroom,2026-11-16,195.2
+C109,Classroom 9,Classroom,2026-11-17,166.85
+C109,Classroom 9,Classroom,2026-11-18,156.67
+C109,Classroom 9,Classroom,2026-11-19,157.56
+C109,Classroom 9,Classroom,2026-11-20,178.64
+C109,Classroom 9,Classroom,2026-11-21,62.2
+C109,Classroom 9,Classroom,2026-11-22,80.16
+C109,Classroom 9,Classroom,2026-11-23,153.61
+C109,Classroom 9,Classroom,2026-11-24,200.29
+C109,Classroom 9,Classroom,2026-11-25,194.67
+C109,Classroom 9,Classroom,2026-11-26,195.41
+C109,Classroom 9,Classroom,2026-11-27,131.27
+C109,Classroom 9,Classroom,2026-11-28,72.52
+C109,Classroom 9,Classroom,2026-11-29,62.23
+C109,Classroom 9,Classroom,2026-11-30,135.14
+C109,Classroom 9,Classroom,2026-12-01,147.3
+C109,Classroom 9,Classroom,2026-12-02,181.28
+C109,Classroom 9,Classroom,2026-12-03,169.62
+C109,Classroom 9,Classroom,2026-12-04,164.42
+C110,Classroom 10,Classroom,2026-11-05,149.5
+C110,Classroom 10,Classroom,2026-11-06,218.92
+C110,Classroom 10,Classroom,2026-11-07,63.39
+C110,Classroom 10,Classroom,2026-11-08,69.81
+C110,Classroom 10,Classroom,2026-11-09,163.69
+C110,Classroom 10,Classroom,2026-11-10,175.8
+C110,Classroom 10,Classroom,2026-11-11,186.87
+C110,Classroom 10,Classroom,2026-11-12,168.88
+C110,Classroom 10,Classroom,2026-11-13,168.32
+C110,Classroom 10,Classroom,2026-11-14,67.45
+C110,Classroom 10,Classroom,2026-11-15,94.41
+C110,Classroom 10,Classroom,2026-11-16,171.2
+C110,Classroom 10,Classroom,2026-11-17,168.98
+C110,Classroom 10,Classroom,2026-11-18,152.78
+C110,Classroom 10,Classroom,2026-11-19,170.51
+C110,Classroom 10,Classroom,2026-11-20,225.26
+C110,Classroom 10,Classroom,2026-11-21,69.63
+C110,Classroom 10,Classroom,2026-11-22,48.12
+C110,Classroom 10,Classroom,2026-11-23,200.81
+C110,Classroom 10,Classroom,2026-11-24,210.88
+C110,Classroom 10,Classroom,2026-11-25,168.79
+C110,Classroom 10,Classroom,2026-11-26,241.31
+C110,Classroom 10,Classroom,2026-11-27,186.7
+C110,Classroom 10,Classroom,2026-11-28,62.82
+C110,Classroom 10,Classroom,2026-11-29,62.75
+C110,Classroom 10,Classroom,2026-11-30,167.1
+C110,Classroom 10,Classroom,2026-12-01,189.01
+C110,Classroom 10,Classroom,2026-12-02,166.23
+C110,Classroom 10,Classroom,2026-12-03,153.57
+C110,Classroom 10,Classroom,2026-12-04,190.19
+L101,Computer Lab 1,Laboratory,2026-11-05,215.42
+L101,Computer Lab 1,Laboratory,2026-11-06,300.84
+L101,Computer Lab 1,Laboratory,2026-11-07,128.15
+L101,Computer Lab 1,Laboratory,2026-11-08,81.33
+L101,Computer Lab 1,Laboratory,2026-11-09,306.1
+L101,Computer Lab 1,Laboratory,2026-11-10,247.92
+L101,Computer Lab 1,Laboratory,2026-11-11,207.79
+L101,Computer Lab 1,Laboratory,2026-11-12,254.85
+L101,Computer Lab 1,Laboratory,2026-11-13,277.22
+L101,Computer Lab 1,Laboratory,2026-11-14,103.36
+L101,Computer Lab 1,Laboratory,2026-11-15,107.07
+L101,Computer Lab 1,Laboratory,2026-11-16,300.45
+L101,Computer Lab 1,Laboratory,2026-11-17,230.83
+L101,Computer Lab 1,Laboratory,2026-11-18,245.28
+L101,Computer Lab 1,Laboratory,2026-11-19,291.03
+L101,Computer Lab 1,Laboratory,2026-11-20,307.36
+L101,Computer Lab 1,Laboratory,2026-11-21,93.6
+L101,Computer Lab 1,Laboratory,2026-11-22,75.18
+L101,Computer Lab 1,Laboratory,2026-11-23,252.75
+L101,Computer Lab 1,Laboratory,2026-11-24,201.43
+L101,Computer Lab 1,Laboratory,2026-11-25,312.59
+L101,Computer Lab 1,Laboratory,2026-11-26,193.63
+L101,Computer Lab 1,Laboratory,2026-11-27,239.77
+L101,Computer Lab 1,Laboratory,2026-11-28,99.19
+L101,Computer Lab 1,Laboratory,2026-11-29,110.44
+L101,Computer Lab 1,Laboratory,2026-11-30,292.25
+L101,Computer Lab 1,Laboratory,2026-12-01,208.51
+L101,Computer Lab 1,Laboratory,2026-12-02,252.22
+L101,Computer Lab 1,Laboratory,2026-12-03,249.1
+L101,Computer Lab 1,Laboratory,2026-12-04,244.59
+L102,Computer Lab 2,Laboratory,2026-11-05,229.49
+L102,Computer Lab 2,Laboratory,2026-11-06,229.62
+L102,Computer Lab 2,Laboratory,2026-11-07,101.6
+L102,Computer Lab 2,Laboratory,2026-11-08,122.56
+L102,Computer Lab 2,Laboratory,2026-11-09,290.93
+L102,Computer Lab 2,Laboratory,2026-11-10,172.25
+L102,Computer Lab 2,Laboratory,2026-11-11,236.07
+L102,Computer Lab 2,Laboratory,2026-11-12,220.83
+L102,Computer Lab 2,Laboratory,2026-11-13,315.71
+L102,Computer Lab 2,Laboratory,2026-11-14,119.07
+L102,Computer Lab 2,Laboratory,2026-11-15,83.06
+L102,Computer Lab 2,Laboratory,2026-11-16,268.35
+L102,Computer Lab 2,Laboratory,2026-11-17,276.74
+L102,Computer Lab 2,Laboratory,2026-11-18,235.94
+L102,Computer Lab 2,Laboratory,2026-11-19,266.66
+L102,Computer Lab 2,Laboratory,2026-11-20,293.47
+L102,Computer Lab 2,Laboratory,2026-11-21,109.24
+L102,Computer Lab 2,Laboratory,2026-11-22,95.36
+L102,Computer Lab 2,Laboratory,2026-11-23,203.08
+L102,Computer Lab 2,Laboratory,2026-11-24,243.07
+L102,Computer Lab 2,Laboratory,2026-11-25,289.34
+L102,Computer Lab 2,Laboratory,2026-11-26,197.18
+L102,Computer Lab 2,Laboratory,2026-11-27,272.73
+L102,Computer Lab 2,Laboratory,2026-11-28,126.32
+L102,Computer Lab 2,Laboratory,2026-11-29,125.45
+L102,Computer Lab 2,Laboratory,2026-11-30,246.37
+L102,Computer Lab 2,Laboratory,2026-12-01,264.97
+L102,Computer Lab 2,Laboratory,2026-12-02,291.37
+L102,Computer Lab 2,Laboratory,2026-12-03,255.64
+L102,Computer Lab 2,Laboratory,2026-12-04,247.86
+B101,Library,Library,2026-11-05,148.69
+B101,Library,Library,2026-11-06,222.3
+B101,Library,Library,2026-11-07,77.79
+B101,Library,Library,2026-11-08,84.17
+B101,Library,Library,2026-11-09,176.65
+B101,Library,Library,2026-11-10,170.65
+B101,Library,Library,2026-11-11,148.92
+B101,Library,Library,2026-11-12,214.18
+B101,Library,Library,2026-11-13,229.48
+B101,Library,Library,2026-11-14,92.17
+B101,Library,Library,2026-11-15,64.65
+B101,Library,Library,2026-11-16,200.78
+B101,Library,Library,2026-11-17,178.23
+B101,Library,Library,2026-11-18,177.34
+B101,Library,Library,2026-11-19,157.8
+B101,Library,Library,2026-11-20,159.45
+B101,Library,Library,2026-11-21,92.64
+B101,Library,Library,2026-11-22,111.59
+B101,Library,Library,2026-11-23,205.55
+B101,Library,Library,2026-11-24,221.01
+B101,Library,Library,2026-11-25,203.66
+B101,Library,Library,2026-11-26,197.12
+B101,Library,Library,2026-11-27,178.9
+B101,Library,Library,2026-11-28,101.25
+B101,Library,Library,2026-11-29,101.75
+B101,Library,Library,2026-11-30,183.13
+B101,Library,Library,2026-12-01,229.18
+B101,Library,Library,2026-12-02,152.89
+B101,Library,Library,2026-12-03,192.57
+B101,Library,Library,2026-12-04,218.62
+F101,Canteen,Canteen,2026-11-05,719.73
+F101,Canteen,Canteen,2026-11-06,982.43
+F101,Canteen,Canteen,2026-11-07,418.36
+F101,Canteen,Canteen,2026-11-08,384.8
+F101,Canteen,Canteen,2026-11-09,675.77
+F101,Canteen,Canteen,2026-11-10,928.04
+F101,Canteen,Canteen,2026-11-11,727.64
+F101,Canteen,Canteen,2026-11-12,1042.18
+F101,Canteen,Canteen,2026-11-13,992.0
+F101,Canteen,Canteen,2026-11-14,361.61
+F101,Canteen,Canteen,2026-11-15,332.13
+F101,Canteen,Canteen,2026-11-16,837.59
+F101,Canteen,Canteen,2026-11-17,858.26
+F101,Canteen,Canteen,2026-11-18,835.37
+F101,Canteen,Canteen,2026-11-19,779.23
+F101,Canteen,Canteen,2026-11-20,840.64
+F101,Canteen,Canteen,2026-11-21,370.61
+F101,Canteen,Canteen,2026-11-22,279.78
+F101,Canteen,Canteen,2026-11-23,1020.1
+F101,Canteen,Canteen,2026-11-24,1043.84
+F101,Canteen,Canteen,2026-11-25,1090.26
+F101,Canteen,Canteen,2026-11-26,851.02
+F101,Canteen,Canteen,2026-11-27,1096.21
+F101,Canteen,Canteen,2026-11-28,331.77
+F101,Canteen,Canteen,2026-11-29,344.78
+F101,Canteen,Canteen,2026-11-30,775.98
+F101,Canteen,Canteen,2026-12-01,796.35
+F101,Canteen,Canteen,2026-12-02,931.62
+F101,Canteen,Canteen,2026-12-03,765.22
+F101,Canteen,Canteen,2026-12-04,871.11
+A101,Admin Block,Administration,2026-11-05,330.37
+A101,Admin Block,Administration,2026-11-06,317.21
+A101,Admin Block,Administration,2026-11-07,128.86
+A101,Admin Block,Administration,2026-11-08,164.2
+A101,Admin Block,Administration,2026-11-09,276.11
+A101,Admin Block,Administration,2026-11-10,275.0
+A101,Admin Block,Administration,2026-11-11,353.51
+A101,Admin Block,Administration,2026-11-12,274.32
+A101,Admin Block,Administration,2026-11-13,321.21
+A101,Admin Block,Administration,2026-11-14,131.39
+A101,Admin Block,Administration,2026-11-15,92.72
+A101,Admin Block,Administration,2026-11-16,380.81
+A101,Admin Block,Administration,2026-11-17,282.55
+A101,Admin Block,Administration,2026-11-18,315.05
+A101,Admin Block,Administration,2026-11-19,390.46
+A101,Admin Block,Administration,2026-11-20,264.08
+A101,Admin Block,Administration,2026-11-21,106.84
+A101,Admin Block,Administration,2026-11-22,152.3
+A101,Admin Block,Administration,2026-11-23,310.07
+A101,Admin Block,Administration,2026-11-24,353.48
+A101,Admin Block,Administration,2026-11-25,276.11
+A101,Admin Block,Administration,2026-11-26,346.99
+A101,Admin Block,Administration,2026-11-27,383.1
+A101,Admin Block,Administration,2026-11-28,113.53
+A101,Admin Block,Administration,2026-11-29,139.96
+A101,Admin Block,Administration,2026-11-30,322.83
+A101,Admin Block,Administration,2026-12-01,352.62
+A101,Admin Block,Administration,2026-12-02,329.19
+A101,Admin Block,Administration,2026-12-03,306.6
+A101,Admin Block,Administration,2026-12-04,263.24

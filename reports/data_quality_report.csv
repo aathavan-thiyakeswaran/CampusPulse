@@ -1,0 +1,4 @@
+dataset,total_records,missing_values,duplicate_records,quality_status,total_consumption,average_consumption,minimum_consumption,maximum_consumption,total_prepared_kg,total_served_kg,total_waste_kg,average_waste_kg,waste_percentage
+Electricity,450,0,0,Passed,12037.12,26.75,6.15,85.07,,,,,
+Water,450,0,0,Passed,93460.12,207.69,48.12,1096.21,,,,,
+Food Waste,30,0,0,Passed,,,,,3602.62,3053.89,548.73,18.29,15.23

@@ -1,0 +1,7 @@
+resource,location,observed_value,recommendation,priority
+Electricity,Computer Lab 1,55.18,"Review AC usage, switch off unused lights and inspect electrical equipment.",High
+Electricity,Computer Lab 2,51.19,"Review AC usage, switch off unused lights and inspect electrical equipment.",High
+Electricity,Library,33.37,"Review AC usage, switch off unused lights and inspect electrical equipment.",High
+Water,Admin Block,268.49,Inspect taps and pipelines for leakage and monitor daily water usage.,High
+Water,Canteen,742.81,Inspect taps and pipelines for leakage and monitor daily water usage.,High
+Food Waste,Canteen,15.23,"Improve meal demand forecasting, adjust food preparation quantities and monitor leftover food.",High
